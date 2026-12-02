@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pochettes Kirby</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600&display=swap">
+<style>
+/* Grille de pochettes façon étagère, triées par année de sortie */
+:root{--bg:#fff6fa;--card:#ffffff;--fg:#3b2131;--muted:#8a6278;--accent:#e2457f;--line:#f3d3e1;
+--display:"Fredoka","Trebuchet MS",system-ui,sans-serif;--body:"Nunito",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1219;--card:#2a1b25;--fg:#fbe9f2;--muted:#c39ab0;--accent:#ff7aab;--line:#3d2836;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d1219;--card:#2a1b25;--fg:#fbe9f2;--muted:#c39ab0;--accent:#ff7aab;--line:#3d2836;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body)}
+main{max-width:1200px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,5vw,2.8rem);margin:0;color:var(--accent);text-wrap:balance}
+.sub{color:var(--muted);margin:6px 0 24px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+@media (max-width:420px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.card{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.box{aspect-ratio:3/4;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;padding:8px;overflow:hidden}
+.box img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+figcaption{display:flex;flex-direction:column;gap:2px}
+.yr{font-family:var(--display);font-weight:500;color:var(--accent);font-size:.8rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.nm{font-weight:600;font-size:.9rem;line-height:1.25}
+footer{margin-top:36px;color:var(--muted);font-size:.8rem}
+</style>
+<style>body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<main>
+<h1>Pochettes des jeux Kirby</h1>
+<p class="sub">34 jeux de la série, de Kirby's Dream Land (1992) à aujourd'hui, par année de sortie.</p>
+<div class="grid">
+<figure class="card"><div class="box"><img src="web/kirby-s-dream-land.jpg" alt="Pochette de Kirby&#x27;s Dream Land" loading="lazy" decoding="async"></div><figcaption><span class="yr">1992</span><span class="nm">Kirby&#x27;s Dream Land</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-adventure.jpg" alt="Pochette de Kirby&#x27;s Adventure" loading="lazy" decoding="async"></div><figcaption><span class="yr">1993</span><span class="nm">Kirby&#x27;s Adventure</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-pinball-land.jpg" alt="Pochette de Kirby&#x27;s Pinball Land" loading="lazy" decoding="async"></div><figcaption><span class="yr">1993</span><span class="nm">Kirby&#x27;s Pinball Land</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-dream-course.jpg" alt="Pochette de Kirby&#x27;s Dream Course" loading="lazy" decoding="async"></div><figcaption><span class="yr">1994</span><span class="nm">Kirby&#x27;s Dream Course</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-avalanche.jpg" alt="Pochette de Kirby&#x27;s Avalanche" loading="lazy" decoding="async"></div><figcaption><span class="yr">1995</span><span class="nm">Kirby&#x27;s Avalanche</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-block-ball.jpg" alt="Pochette de Kirby&#x27;s Block Ball" loading="lazy" decoding="async"></div><figcaption><span class="yr">1995</span><span class="nm">Kirby&#x27;s Block Ball</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-dream-land-2.jpg" alt="Pochette de Kirby&#x27;s Dream Land 2" loading="lazy" decoding="async"></div><figcaption><span class="yr">1995</span><span class="nm">Kirby&#x27;s Dream Land 2</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-super-star.jpg" alt="Pochette de Kirby Super Star" loading="lazy" decoding="async"></div><figcaption><span class="yr">1996</span><span class="nm">Kirby Super Star</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-dream-land-3.jpg" alt="Pochette de Kirby&#x27;s Dream Land 3" loading="lazy" decoding="async"></div><figcaption><span class="yr">1997</span><span class="nm">Kirby&#x27;s Dream Land 3</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-star-stacker.jpg" alt="Pochette de Kirby&#x27;s Star Stacker" loading="lazy" decoding="async"></div><figcaption><span class="yr">1997</span><span class="nm">Kirby&#x27;s Star Stacker</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-64-the-crystal-shards.jpg" alt="Pochette de Kirby 64: The Crystal Shards" loading="lazy" decoding="async"></div><figcaption><span class="yr">2000</span><span class="nm">Kirby 64: The Crystal Shards</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-tilt-n-tumble.jpg" alt="Pochette de Kirby Tilt &#x27;n&#x27; Tumble" loading="lazy" decoding="async"></div><figcaption><span class="yr">2000</span><span class="nm">Kirby Tilt &#x27;n&#x27; Tumble</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-air-ride.jpg" alt="Pochette de Kirby Air Ride" loading="lazy" decoding="async"></div><figcaption><span class="yr">2003</span><span class="nm">Kirby Air Ride</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-the-amazing-mirror.jpg" alt="Pochette de Kirby &amp; the Amazing Mirror" loading="lazy" decoding="async"></div><figcaption><span class="yr">2004</span><span class="nm">Kirby &amp; the Amazing Mirror</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-canvas-curse.jpg" alt="Pochette de Kirby: Canvas Curse" loading="lazy" decoding="async"></div><figcaption><span class="yr">2005</span><span class="nm">Kirby: Canvas Curse</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-squeak-squad.jpg" alt="Pochette de Kirby: Squeak Squad" loading="lazy" decoding="async"></div><figcaption><span class="yr">2006</span><span class="nm">Kirby: Squeak Squad</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-super-star-ultra.jpg" alt="Pochette de Kirby Super Star Ultra" loading="lazy" decoding="async"></div><figcaption><span class="yr">2008</span><span class="nm">Kirby Super Star Ultra</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-epic-yarn.jpg" alt="Pochette de Kirby&#x27;s Epic Yarn" loading="lazy" decoding="async"></div><figcaption><span class="yr">2010</span><span class="nm">Kirby&#x27;s Epic Yarn</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-mass-attack.jpg" alt="Pochette de Kirby Mass Attack" loading="lazy" decoding="async"></div><figcaption><span class="yr">2011</span><span class="nm">Kirby Mass Attack</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-return-to-dream-land.jpg" alt="Pochette de Kirby&#x27;s Return to Dream Land" loading="lazy" decoding="async"></div><figcaption><span class="yr">2011</span><span class="nm">Kirby&#x27;s Return to Dream Land</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-dream-collection.jpg" alt="Pochette de Kirby&#x27;s Dream Collection" loading="lazy" decoding="async"></div><figcaption><span class="yr">2012</span><span class="nm">Kirby&#x27;s Dream Collection</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-triple-deluxe.jpg" alt="Pochette de Kirby: Triple Deluxe" loading="lazy" decoding="async"></div><figcaption><span class="yr">2013</span><span class="nm">Kirby: Triple Deluxe</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/dedede-s-drum-dash-deluxe.jpg" alt="Pochette de Dedede&#x27;s Drum Dash Deluxe" loading="lazy" decoding="async"></div><figcaption><span class="yr">2014</span><span class="nm">Dedede&#x27;s Drum Dash Deluxe</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-and-the-rainbow-curse.jpg" alt="Pochette de Kirby and the Rainbow Curse" loading="lazy" decoding="async"></div><figcaption><span class="yr">2015</span><span class="nm">Kirby and the Rainbow Curse</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-planet-robobot.jpg" alt="Pochette de Kirby: Planet Robobot" loading="lazy" decoding="async"></div><figcaption><span class="yr">2016</span><span class="nm">Kirby: Planet Robobot</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-battle-royale.jpg" alt="Pochette de Kirby Battle Royale" loading="lazy" decoding="async"></div><figcaption><span class="yr">2017</span><span class="nm">Kirby Battle Royale</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-star-allies.jpg" alt="Pochette de Kirby Star Allies" loading="lazy" decoding="async"></div><figcaption><span class="yr">2018</span><span class="nm">Kirby Star Allies</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/super-kirby-clash.jpg" alt="Pochette de Super Kirby Clash" loading="lazy" decoding="async"></div><figcaption><span class="yr">2019</span><span class="nm">Super Kirby Clash</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-fighters-2.jpg" alt="Pochette de Kirby Fighters 2" loading="lazy" decoding="async"></div><figcaption><span class="yr">2020</span><span class="nm">Kirby Fighters 2</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-and-the-forgotten-land.jpg" alt="Pochette de Kirby and the Forgotten Land" loading="lazy" decoding="async"></div><figcaption><span class="yr">2022</span><span class="nm">Kirby and the Forgotten Land</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-dream-buffet.jpg" alt="Pochette de Kirby&#x27;s Dream Buffet" loading="lazy" decoding="async"></div><figcaption><span class="yr">2022</span><span class="nm">Kirby&#x27;s Dream Buffet</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-air-riders.jpg" alt="Pochette de Kirby Air Riders" loading="lazy" decoding="async"></div><figcaption><span class="yr">2025</span><span class="nm">Kirby Air Riders</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-and-the-world-beyond.jpg" alt="Pochette de Kirby and the World Beyond" loading="lazy" decoding="async"></div><figcaption><span class="yr">2027</span><span class="nm">Kirby and the World Beyond</span></figcaption></figure>
+<figure class="card"><div class="box"><img src="web/kirby-s-blowout-blast.jpg" alt="Pochette de Kirby&#x27;s Blowout Blast" loading="lazy" decoding="async"></div><figcaption><span class="yr">—</span><span class="nm">Kirby&#x27;s Blowout Blast</span></figcaption></figure>
+</div>
+<footer>Pochettes issues des articles Wikipédia (en) de chaque jeu. Remasters et rééditions (Deluxe, Ultra…) regroupés avec le jeu d'origine quand Wikipédia n'a pas de page séparée.</footer>
+</main>
+</body>
+</html>
